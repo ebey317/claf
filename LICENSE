@@ -1,21 +1,32 @@
-MIT License
+Copyright (c) 2026 Master AI (Elijah Wilkins). All rights reserved.
 
-Copyright (c) 2026 Elijah Wilkins
+This repository and everything in it -- source code, documentation, data,
+images and other files (together, the "Software") -- is the property of
+Master AI (Elijah Wilkins).
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+No license is granted. Without prior written permission from the copyright
+holder, you may not copy, modify, merge, publish, distribute, sublicense,
+sell, rent, host as a service, or otherwise use the Software, in whole or in
+part, or make works derived from it.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Where this repository is public on GitHub, GitHub's Terms of Service let
+other GitHub users view it and fork it on GitHub. That is the only use
+allowed; a fork carries no other right and must keep this notice.
+
+Earlier versions of some of this code may have been published under a
+different license (such as MIT). Copies obtained under that license before
+this notice was added stay under it. This notice governs this version and
+every later version.
+
+Third-party components included here remain under their own licenses, as
+stated in their own files.
+
+For permission or a commercial license, contact the copyright holder through
+https://github.com/ebey317.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
