@@ -1,6 +1,6 @@
 # CLAF — Closed-Loop Agent Framework
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: All rights reserved](https://img.shields.io/badge/License-All%20rights%20reserved-red.svg)](LICENSE)
 [![Last Commit](https://img.shields.io/github/last-commit/ebey317/claf)](https://github.com/ebey317/claf/commits)
 [![Language](https://img.shields.io/github/languages/top/ebey317/claf)](https://github.com/ebey317/claf)
 [![Stars](https://img.shields.io/github/stars/ebey317/claf?style=social)](https://github.com/ebey317/claf/stargazers)
@@ -257,7 +257,7 @@ Please do not add cloud-tier code paths that bypass the `off_grid` guard. The wh
 
 ## License
 
-MIT © Elijah Wilkins. See [LICENSE](LICENSE) for full text.
+Copyright © 2026 Master AI (Elijah Wilkins). All rights reserved. See [LICENSE](LICENSE).
 
 ---
 
